@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="sl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Primer spletne strani za Dachdecker, naredil Kaden Digital</title><link rel="icon" href="data:,"><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="To je samo primer spletne strani. Naredil Kaden Digital. Ni prava stran podjetja Dachdecker, krovska dela d.o.o.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2831;--skril:#27323d;--opeka:#ab3c16;--opeka2:#8d2f0f;--les:#e0a869;--megla:#e4e9ed;--side:clamp(20px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 18px/1.5 "Bricolage Grotesque",system-ui,"Segoe UI",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit}button,select,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer}
+h1,h2{font-weight:800;font-stretch:80%;line-height:.98;letter-spacing:-.022em;text-wrap:balance}h1{font-size:clamp(60px,7.4vw,128px)}h2{font-size:clamp(44px,5.2vw,88px)}
+:focus-visible{outline:3px solid var(--les);outline-offset:3px;border-radius:4px}
+.note{background:var(--les);color:var(--ink);font-size:14px;font-weight:600;line-height:32px;height:32px;text-align:center;white-space:nowrap;overflow:hidden}.note .s{display:none}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:60px;padding:0 28px;border-radius:8px;font-weight:700;font-size:19px;text-decoration:none;white-space:nowrap;transition:transform .16s var(--ease),background-color .16s}.b:active{transform:scale(.97)}
+.b svg{width:20px;height:20px;fill:currentColor;flex:none}.p{background:var(--opeka);color:#fff}.w{background:#fff;color:var(--ink)}
+@media(hover:hover){.p:hover{background:var(--opeka2)}.w:hover{background:var(--megla)}.bar nav a:hover,.oc:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}}
+.cap{position:absolute;z-index:2;right:12px;bottom:12px;font-size:13px;line-height:1;color:#fff;background:rgba(20,26,32,.66);padding:6px 9px;border-radius:4px}
+/* glava */
+.mast{position:sticky;top:0;z-index:20;background:var(--skril);color:#fff}.bar{display:flex;align-items:center;gap:34px;height:72px;padding:0 var(--side)}
+.logo{text-decoration:none;margin-right:auto;font-weight:800;font-stretch:80%;font-size:29px;letter-spacing:-.02em;line-height:1;white-space:nowrap}.logo span{font-weight:400;font-stretch:100%;font-size:17px;letter-spacing:0;margin-left:9px}
+.bar nav{display:flex;gap:30px}.bar nav a{text-decoration:none;font-weight:600;font-size:17px;padding:8px 0}.bar .b{min-height:46px;padding:0 20px;font-size:18px}.mb{display:none}
+/* uvod: stara streha, rob plošče ima naklon strehe */
+.uv{position:relative;height:calc(100svh - 104px);min-height:560px;max-height:920px;background:var(--skril);color:#fff;overflow:hidden}.uv picture{position:absolute;inset:0 0 0 38%}.uv img{object-position:60% 50%}
+.uv .n{position:absolute;inset:0 auto 0 0;width:64%;background:var(--skril);clip-path:polygon(0 0,72% 0,100% 100%,0 100%);display:flex;flex-direction:column;justify-content:center;padding:0 22% 0 var(--side)}
+.uv .n p{font-size:clamp(20px,1.6vw,25px);line-height:1.38;margin-top:22px;max-width:21em}.uv .g{display:flex;gap:12px;margin-top:34px}.oc{display:inline-block;margin-top:24px;font-weight:600;font-size:18px;color:var(--les);text-decoration:none}
+/* nova kritina: strešniki se polagajo, ko se stran premika */
+.kr{height:420svh;background:#1b232b}.od{position:sticky;top:0;height:100svh;overflow:hidden;background:#1b232b url(foto/letve.jpg) 50%/cover;color:#fff}.od canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0}.od.ima canvas{opacity:1}
+.od::before,.od::after{content:"";position:absolute;z-index:1;inset:0 0 auto;height:76%;background:radial-gradient(76% 100% at 0 0,rgba(16,21,27,.94) 30%,rgba(16,21,27,.6) 62%,transparent)}.od::after{inset:auto 0 0;height:62%;background:radial-gradient(80% 100% at 0 100%,rgba(16,21,27,.95) 36%,rgba(16,21,27,.6) 66%,transparent);opacity:0;transition:opacity .4s}.konec::after{opacity:1}
+.od .t{position:absolute;z-index:2;top:calc(72px + clamp(26px,5vh,60px));left:var(--side)}.od h2{font-size:clamp(54px,6.6vw,112px)}
+.dan{display:flex;align-items:center;gap:18px;margin-top:20px;font-weight:700;font-size:26px;line-height:1;font-variant-numeric:tabular-nums}.dan i{display:flex;gap:5px}.dan u{width:34px;height:9px;border-radius:2px 2px 6px 6px;background:rgba(255,255,255,.26);transition:background-color .25s}.dan u.d{background:var(--les)}
+.od blockquote{position:absolute;z-index:2;left:var(--side);right:var(--side);bottom:clamp(38px,7vh,76px);max-width:24em;font-weight:600;font-size:clamp(23px,2.1vw,33px);line-height:1.25;opacity:0;transform:translateY(14px);transition:opacity .4s,transform .5s var(--ease)}.konec blockquote{opacity:1;transform:none}
+cite{display:block;font-style:normal;font-weight:400;font-size:17px;margin-top:9px}.od .cap{bottom:auto;top:88px}
+.stoji{height:100svh}.stoji .od{background-image:url(foto/kritina.jpg)}.stoji canvas{display:none}
+/* ogled */
+.og{display:grid;grid-template-columns:1.18fr 1fr}.og figure{position:relative;margin:0;min-height:clamp(480px,50vw,820px)}.og figure img{position:absolute;inset:0;object-position:62% 50%}.og .t{padding:clamp(56px,7vw,120px) var(--side) clamp(56px,7vw,120px) clamp(32px,5vw,84px);align-self:center}.og p{font-size:21px;line-height:1.45;margin:20px 0 30px;max-width:24em}
+/* kaj delamo */
+.kd{background:var(--megla);padding:clamp(64px,8vw,130px) var(--side)}.kd dl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,3.6vw,60px) clamp(28px,4vw,72px);margin-top:clamp(34px,4vw,64px)}.kd dt{font-weight:800;font-stretch:86%;font-size:clamp(27px,2.2vw,36px);line-height:1.08;letter-spacing:-.015em}.kd dd{margin:8px 0 0;font-size:19px;max-width:22em}
+.sl{position:relative;height:clamp(300px,44vw,720px);overflow:hidden}.sl img{object-position:50% 42%}
+/* mnenja */
+.mn{background:var(--opeka);color:#fff;padding:clamp(64px,8vw,130px) var(--side)}.mn>p{font-size:21px;margin-top:16px}.mn div{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(28px,4vw,72px);margin-top:clamp(36px,4.4vw,70px);align-items:start}.mn blockquote{font-weight:600;font-size:clamp(22px,1.8vw,28px);line-height:1.28}.mn blockquote:first-child{font-size:clamp(28px,2.7vw,44px);line-height:1.14}
+/* kontakt: stavek, ki postane mail */
+.kn{padding:clamp(64px,8vw,130px) var(--side)}.st{font-weight:700;font-stretch:88%;font-size:clamp(27px,3.1vw,52px);line-height:1.5;letter-spacing:-.015em;margin:26px 0 34px;max-width:21em}.st select,.st input{font-weight:700;letter-spacing:inherit;font-stretch:inherit;color:var(--opeka);background:none;border:0;border-bottom:3px solid currentColor;border-radius:0;padding:0 2px;height:1.32em;max-width:100%}.st input{width:7em}.st input::placeholder{color:var(--opeka);opacity:.55}.st option{font-size:18px;color:var(--ink)}
+.kn .g{display:flex;gap:12px;flex-wrap:wrap}.kn .w{background:var(--megla)}.kn address{font-style:normal;margin-top:34px;line-height:1.65}
+footer{background:var(--skril);color:#ccd5dd;padding:32px var(--side) 36px;font-size:15.5px}footer p{max-width:62em}.dno{display:none}
+@media(max-width:1040px){.bar nav{display:none}}
+@media(max-width:820px){
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}html{scroll-padding-top:60px}
+ .note{font-size:clamp(11px,3.4vw,13px);height:28px;line-height:28px}.note .s{display:inline}.note .l{display:none}
+ .bar{height:60px}.logo{font-size:25px}.logo span{font-size:15.5px;margin-left:7px}.bar .b{display:none}.mb{display:flex;align-items:center;gap:10px;font-weight:700;min-height:48px}.mb i{width:19px;height:9px;border-block:2.5px solid}
+ #m{border:0;margin:0;padding:6px var(--side) 40px;inset:28px 0 0;width:100%;height:calc(100% - 28px);max-width:none;max-height:none;background:var(--skril);color:#fff}#m .z{display:flex;justify-content:flex-end}#m .z button{min-height:48px;font-weight:700}#m a{display:block;font-weight:800;font-stretch:80%;letter-spacing:-.02em;font-size:44px;line-height:1.45;text-decoration:none}
+ h1{font-size:min(17.6vw,84px)}h2{font-size:min(13vw,62px)}
+ .uv{height:calc(100svh - 88px - 76px);min-height:500px;max-height:760px}.uv picture{inset:0 0 40%}.uv .n{inset:auto 0 0;width:100%;height:59%;clip-path:polygon(0 0,100% 13%,100% 100%,0 100%);padding:44px var(--side) 0;justify-content:center}.uv .n p{font-size:19px;margin-top:12px}.uv .g{display:none}.oc{margin-top:12px;font-size:17px}.uv .cap{bottom:auto;top:12px}
+ .kr{height:400svh}.od{background-image:url(foto/letve-m.jpg)}.stoji .od{background-image:url(foto/kritina-m.jpg)}.od h2{font-size:min(16.6vw,80px)}.od .t{top:84px;right:var(--side)}.dan{margin-top:14px;font-size:23px;gap:14px}.dan u{width:26px}.od::before{height:46%;background:linear-gradient(rgba(16,21,27,.93) 24%,rgba(16,21,27,.66) 60%,transparent)}.od::after{height:52%;background:linear-gradient(transparent,rgba(16,21,27,.9) 60%)}.od blockquote{bottom:calc(76px + 30px);font-size:23px}.od .cap{top:auto;bottom:88px;transition:opacity .3s}.konec .cap{opacity:0}
+ .og{grid-template-columns:1fr}.og figure{min-height:0;aspect-ratio:1.02}.og .t{padding:40px var(--side) 60px}.og p{font-size:20px;margin:14px 0 24px}.og .b,.kn .g .b{width:100%}
+ .kd{padding:56px var(--side)}.kd dl{grid-template-columns:1fr;gap:24px;margin-top:28px}.sl{height:auto;aspect-ratio:1.25}
+ .mn{padding:56px var(--side) 64px}.mn div{grid-template-columns:1fr;gap:32px}.kn{padding:56px var(--side)}
+ .dno{position:fixed;z-index:19;inset:auto 0 0;display:grid;grid-template-columns:1.2fr 1fr;gap:8px;background:#fff;padding:9px 12px calc(9px + env(safe-area-inset-bottom));border-top:1px solid #d3dbe1}.dno .b{min-height:56px;padding:0 8px;font-size:18px}.dno .w{background:var(--megla)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="t" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></symbol><symbol id="e" viewBox="0 0 24 24"><path d="M3 5h18c.6 0 1 .4 1 1v.6l-10 6.2L2 6.600V6c0-.6.4-1 1-1zm-1 4v9c0 .6.400 1 1 1h18c.6 0 1-.4 1-1V9l-10 6.200z"/></symbol></svg>
+<div class="note"><span class="l">Samo primer, naredil Kaden Digital. To ni prava stran podjetja Dachdecker.</span><span class="s">Samo primer, naredil Kaden Digital</span></div>
+<header class="mast"><div class="bar"><a class="logo" href="#vrh">Dachdecker<span>krovska dela</span></a><nav aria-label="Meni"><a href="#delamo">Kaj delamo</a><a href="#mnenja">Mnenja</a><a href="#kontakt">Kontakt</a></nav><a class="b p" href="tel:+38641374160"><svg><use href="#t"/></svg>041 374 160</a><button class="mb" popovertarget="m"><i></i>Meni</button></div></header>
+<div id="m" popover><div class="z"><button popovertarget="m" popovertargetaction="hide">Zapri</button></div><a href="#delamo">Kaj delamo</a><a href="#mnenja">Mnenja</a><a href="#kontakt">Kontakt</a></div>
+<main id="vrh">
+<section class="uv"><picture><source media="(max-width:820px)" srcset="foto/stara-m.jpg"><img src="foto/stara.jpg" alt="Stara opečna streha z mahom in strešnim oknom" fetchpriority="high"></picture><span class="cap">Slika za primer</span><div class="n"><h1>Stara streha dol, nova gor.</h1><p>Krovska, kleparska in tesarska dela. Ljubljana z okolico in Gorenjska.</p><div class="g"><a class="b p" href="tel:+38641374160"><svg><use href="#t"/></svg>041 374 160</a><a class="b w" href="#kontakt"><svg><use href="#e"/></svg>Pišite nam</a></div><div><a class="oc" href="#mnenja">Ocena 4,8 od 5 na primerjam.si</a></div></div></section>
+<section class="kr"><div class="od"><canvas aria-hidden="true"></canvas><div class="t"><h2>Streha v 7 dneh</h2><p class="dan"><span>1. dan</span><i aria-hidden="true"><u></u><u></u><u></u><u></u><u></u><u></u><u></u></i></p></div><blockquote>„Ekipa, ki je štela 4 ljudi je delala marljivo in v&nbsp;7&nbsp;dneh končala prekrivanje strehe.“<cite>Matjaž T., primerjam.si</cite></blockquote><span class="cap">Slika za primer</span></div></section>
+<section class="og"><figure><img src="foto/pas.jpg" alt="Mojster s kladivom za pasom" loading="lazy"><span class="cap">Slika za primer</span></figure><div class="t"><h2>Na ogled pride mojster sam</h2><p>Tako je o nas napisal Matjaž T. Mojster je prišel sam, v delovni obleki in s&nbsp;kamionom.</p><a class="b p" href="tel:+38641374160"><svg><use href="#t"/></svg>Dogovorite se za ogled</a></div></section>
+<section class="kd" id="delamo"><h2>Kaj delamo</h2><dl><div><dt>Menjava kritine</dt><dd>Opečna, betonska, pločevinasta in bitumenska kritina.</dd></div><div><dt>Ostrešja</dt><dd>Nova ostrešja in obnova starih.</dd></div><div><dt>Žlebovi</dt><dd>Žlebovi, obrobe in druga kleparska dela.</dd></div><div><dt>Ravne strehe</dt><dd>Hidroizolacija, da voda ostane zunaj.</dd></div><div><dt>Strešna okna</dt><dd>Vgradnja oken in obrob okrog njih.</dd></div><div><dt>Leseni nadstreški</dt><dd>Nadstreški in druga tesarska dela.</dd></div></dl></section>
+<div class="sl"><img src="foto/oblic.jpg" alt="Tesar obdeluje les z obličem" loading="lazy"><span class="cap">Slika za primer</span></div>
+<section class="mn" id="mnenja"><h2>29 ocen, povprečje 4,8</h2><p>Mnenja strank s strani primerjam.si</p><div><blockquote>„Delo je bilo opravljeno odlično. Izvajalec se je držal rokov“<cite>Lili K.</cite></blockquote><blockquote>„Izbrali smo krovstvo Dachdecker in izbrali odlično ekipo.“<cite>Metka P.</cite></blockquote><blockquote>„Odziven, redno se je držal napovedanih rokov.“<cite>Breda A.</cite></blockquote></div></section>
+<section class="kn" id="kontakt"><h2>Pišite nam</h2><p class="st"><label>Potrebujem <select id="kaj" aria-label="Kaj potrebujete"><option>novo streho</option><option>popravilo strehe</option><option>novo ostrešje</option><option>žlebove</option><option>strešno okno</option><option>nadstrešek</option></select></label> <label>za hišo v&nbsp;kraju <input id="kraj" placeholder="Ljubljana" autocomplete="off" aria-label="Kraj"></label></p>
+<div class="g"><a class="b p" id="pisi" href="mailto:dachdeckerdoo@gmail.com"><svg><use href="#e"/></svg>Pošljite mail</a><a class="b w" href="tel:+38641374160"><svg><use href="#t"/></svg>041 374 160</a></div>
+<address>Dachdecker, krovska dela d.o.o.<br>Ljubljana<br><a href="mailto:dachdeckerdoo@gmail.com">dachdeckerdoo@gmail.com</a></address></section>
+</main>
+<footer><p>To je samo primer, naredil ga je <a href="https://www.kaden-digital.com">Kaden Digital</a>. Ni prava stran podjetja Dachdecker, krovska dela d.o.o. Slike so proste slike z interneta. Na pravi strani bi bile slike vaših streh. Podatki so iz javnih imenikov, mnenja s strani primerjam.si, december 2026.</p></footer>
+<div class="dno"><a class="b p" href="tel:+38641374160"><svg><use href="#t"/></svg>Pokličite</a><a class="b w" href="#kontakt"><svg><use href="#e"/></svg>Pišite</a></div>
+<script type="module">
+const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)],mir=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pismo=()=>{const k=$('#kaj').value,m=$('#kraj').value.trim();$('#pisi').href=`mailto:dachdeckerdoo@gmail.com?subject=${encodeURIComponent('Potrebujem '+k)}&body=${encodeURIComponent(`Pozdravljeni,\n\npotrebujem ${k}.\n\nKraj ${m}\nMoja telefonska številka `)}`};
+$('#kaj').onchange=$('#kraj').oninput=pismo;pismo();$$('#m a').forEach(a=>a.onclick=()=>$('#m').hidePopover());
+// polaganje strešnikov, vodi ga pomik strani
+const kr=$('.kr'),od=$('.od'),cv=$('canvas',od),dan=$('.dan span'),crt=$$('.dan u');let str=null,zdaj=0,tece=false,D=0;
+const kje=()=>{const r=kr.getBoundingClientRect(),n=r.height-od.offsetHeight;return Math.max(0,Math.min(1,(-r.top/n-.04)/.84))};
+const stanje=(d,k)=>{if(d!==D){D=d;dan.textContent=d+'. dan';crt.forEach((u,i)=>u.classList.toggle('d',i<d))}od.classList.toggle('konec',k)};
+const risi=p=>{zdaj=p;const f=str?.risi(p)??0;stanje(1+Math.ceil(6*f-1e-6),p>.93)};
+const zanka=()=>{const c=kje(),d=c-zdaj;if(Math.abs(d)<.0006){risi(c);tece=false;return}risi(zdaj+d*.2);requestAnimationFrame(zanka)};
+const zagon=()=>{if(tece||window.__rocno)return;tece=true;requestAnimationFrame(zanka)};
+const stoji=()=>{str=null;kr.classList.add('stoji');stanje(7,true)};stanje(1,false);
+window.__crtaj=()=>risi(kje());
+if(mir)stoji();else new IntersectionObserver(async(e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();try{const{kritina}=await import('./kritina.js');str=await kritina(cv,matchMedia('(max-width:820px)').matches);risi(kje());od.classList.add('ima');addEventListener('scroll',zagon,{passive:true});addEventListener('resize',()=>str&&risi(kje()));cv.addEventListener('webglcontextlost',stoji);window.__ok=true}catch(x){stoji();console.warn(x)}},{rootMargin:'900px'}).observe(kr);
+</script></body></html>
